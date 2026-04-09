@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "fastify": "^5.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}

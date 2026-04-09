@@ -1,0 +1,4 @@
+// make a .gitignore file to ignore node_modules and dist folders
+node_modules
+dist
+package-lock.json
